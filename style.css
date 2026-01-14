@@ -1,0 +1,62 @@
+<style>
+  body { margin: 0; padding: 0; background-color: transparent; font-family: 'Segoe UI', sans-serif; }
+  
+  .tech-stack-container {
+    padding: 30px 0;
+    text-align: center;
+    overflow: hidden; /* বাইরের অংশ লুকানোর জন্য */
+  }
+
+  .heading {
+    color: #00d4ff; /* আপনার সাইটের থিম কালার */
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+    font-weight: bold;
+  }
+
+  /* স্লাইডার অ্যানিমেশন */
+  .slider {
+    display: flex;
+    width: calc(250px * 14); /* লোগো সংখ্যা অনুযায়ী সাইজ */
+    animation: scroll 25s linear infinite; /* মুভমেন্ট স্পিড */
+  }
+
+  .slider:hover {
+    animation-play-state: paused; /* মাউস রাখলে মুভমেন্ট থেমে যাবে */
+  }
+
+  .slide {
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 0 30px;
+  }
+
+  .slide img {
+    width: 60px; /* আইকনের সাইজ */
+    height: 60px;
+    margin-bottom: 10px;
+    filter: grayscale(20%); /* কিছুটা হালকা কালার */
+    transition: 0.3s;
+  }
+
+  .slide img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.1);
+  }
+
+  .slide span {
+    color: #555;
+    font-weight: 600;
+    font-size: 14px;
+  }
+
+  @keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-150px * 7)); }
+  }
+</style>
